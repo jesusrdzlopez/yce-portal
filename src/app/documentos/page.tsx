@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import SitioPublico from "@/components/SitioPublico";
 import BotonDescarga from "@/components/BotonDescarga";
 import BotonPayPal from "@/components/BotonPayPal";
@@ -79,8 +80,7 @@ export default async function DocumentosPage() {
 
       <section className="mx-auto max-w-3xl px-4 py-12">
         <p className="mb-6 leading-relaxed text-slate-700">
-          Crea una carpeta de documentos digitales para enviar por email a tu asesor distrital.
-          Deberá contener los siguientes documentos:
+          Reúne estos documentos digitales en una sola carpeta.
         </p>
 
         <ol className="space-y-4">
@@ -93,6 +93,14 @@ export default async function DocumentosPage() {
               </>
             }
           >
+            <ul className="mt-3 space-y-2">
+              <Nota>
+                Deben firmar el presidente del Club de Leones patrocinador y tu padre o tutor.
+                Con sus firmas, tú y tus padres o tutores confirman que entienden y aceptan los
+                requisitos y el propósito del campamento.
+              </Nota>
+              <Nota>La solicitud necesita la aprobación del asesor distrital de CIJ.</Nota>
+            </ul>
             <div className="mt-3">
               <BotonDescarga idDrive={ID.solicitudInicial} disponible={solicitud} />
             </div>
@@ -111,16 +119,27 @@ export default async function DocumentosPage() {
               <Nota>
                 Debes incluir información sobre tus intereses, estudios y pasatiempos; miembros de tu
                 familia y su ocupación; comunidad de origen; viajes previos; expectativas del
-                intercambio; requisitos dietéticos, de salud o religiosos. La carta deberá estar
-                escrita en inglés y puedes incluir fotografías.
+                intercambio; requisitos dietéticos, de salud o religiosos.
+              </Nota>
+              <Nota>Escríbela en el idioma oficial del intercambio, previamente acordado.</Nota>
+              <Nota>
+                Se sugiere incluir fotografías tuyas y de tu familia. Son opcionales.
               </Nota>
             </ul>
           </Requisito>
 
-          <Requisito numero={3} titulo="Fotografía personal a color del solicitante">
+          <Requisito
+            numero={3}
+            titulo={
+              <>
+                Fotografía a color del participante
+                <Formato texto="PDF" />
+              </>
+            }
+          >
             <ul className="mt-3 space-y-2">
               <Nota>
-                Puede ser en tamaño pasaporte, 4:3 o 4x6”. Debe poder verse muy bien tu cara.
+                Puede ser en tamaño pasaporte, 4:3 o 4 × 6 pulgadas.
               </Nota>
             </ul>
           </Requisito>
@@ -129,13 +148,13 @@ export default async function DocumentosPage() {
             numero={4}
             titulo={
               <>
-                Copia de tu pasaporte
+                Fotografía o copia digital de tu pasaporte
                 <Formato texto="PDF" />
               </>
             }
           >
             <ul className="mt-3 space-y-2">
-              <Nota>Debe tener vigencia de 6 meses o más al momento de iniciar el viaje.</Nota>
+              <Nota>Debe tener una vigencia de al menos 6 meses en la fecha probable de viaje.</Nota>
             </ul>
           </Requisito>
 
@@ -143,10 +162,10 @@ export default async function DocumentosPage() {
             numero={5}
             titulo={
               <>
-                Formulario de aplicación oficial completamente lleno
+                Formato de aplicación “APPLICATION &amp; INDEMNITY FORM” completo
                 <Formato texto="XLSX" />
                 <span className="mx-1 text-slate-400">y</span>
-                <span className="text-slate-900">adicionalmente la última hoja firmada en</span>
+                <span className="text-slate-900">última hoja firmada</span>
                 <Formato texto="PDF" />
               </>
             }
@@ -160,16 +179,10 @@ export default async function DocumentosPage() {
               />
             </div>
             <ul className="mt-4 space-y-2">
-              <Nota>No olvides llenar TODOS los campos requeridos.</Nota>
               <Nota>
-                Además del documento lleno en formato Excel o XLSX, tendrás que añadir de forma
-                independiente la última hoja, correspondiente al apartado de firmas. Puedes
-                imprimirla y escanearla con las firmas autógrafas o generar la hoja en PDF y poner
-                las firmas digitales.
-              </Nota>
-              <Nota>
-                Esta hoja debe tener las firmas del solicitante, Presidente del Club de Leones
-                patrocinador y Padre o Tutor del solicitante. <strong>Formato PDF.</strong>
+                Entrega la hoja de cálculo completa en XLSX y adjunta por separado la última hoja
+                en PDF. Puedes imprimirla, recoger las firmas autógrafas y escanearla, o firmarla
+                digitalmente.
               </Nota>
             </ul>
             <div className="mt-4 rounded-xl bg-slate-50 p-4">
@@ -188,13 +201,34 @@ export default async function DocumentosPage() {
             numero={6}
             titulo={
               <>
-                Comprobante de pago de cuota de participación
+                Consentimiento para el tratamiento de datos personales y aceptación de condiciones
+                de participación en el programa, firmado
+                <Formato texto="PDF" />
+              </>
+            }
+          >
+            <div className="mt-3">
+              <BotonDescarga idDrive={ID.consentimiento} disponible={consentimiento} />
+            </div>
+            <ul className="mt-4 space-y-2">
+              <Nota>
+                Puedes enviar solo la última hoja en PDF, impresa y escaneada con las firmas
+                autógrafas correspondientes o con firmas digitales.
+              </Nota>
+            </ul>
+          </Requisito>
+
+          <Requisito
+            numero={7}
+            titulo={
+              <>
+                Comprobante de pago de la cuota administrativa del Distrito Múltiple B México
                 <Formato texto="PDF" />
               </>
             }
           >
             <ul className="mt-3 space-y-2">
-              <Nota>No se iniciará ningún trámite sin que se acredite el pago.</Nota>
+              <Nota>El trámite inicia una vez cubierta la totalidad de la cuota.</Nota>
               <Nota>Puedes hacerlo mediante transferencia o depósito bancario a la siguiente cuenta:</Nota>
             </ul>
 
@@ -232,28 +266,34 @@ export default async function DocumentosPage() {
               <BotonPayPal />
             </div>
           </Requisito>
-
-          <Requisito
-            numero={7}
-            titulo={
-              <>
-                Consentimiento para el tratamiento de datos personales y aceptación de condiciones
-                de participación en el programa, firmado
-                <Formato texto="PDF" />
-              </>
-            }
-          >
-            <div className="mt-3">
-              <BotonDescarga idDrive={ID.consentimiento} disponible={consentimiento} />
-            </div>
-            <ul className="mt-4 space-y-2">
-              <Nota>
-                Puede enviarse solo la última hoja con las firmas autógrafas correspondientes, con
-                firmas digitales o impresa y digitalizada con firmas autógrafas.
-              </Nota>
-            </ul>
-          </Requisito>
         </ol>
+
+        <section
+          aria-labelledby="envio-expediente"
+          className="mt-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6"
+        >
+          <h2 id="envio-expediente" className="text-lg font-semibold text-slate-900">
+            Cómo enviar tu expediente
+          </h2>
+          <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-slate-700">
+            <li>
+              Envía la carpeta con todos los documentos por correo electrónico al asesor distrital
+              de CIJ que corresponda a tu Club de Leones patrocinador. Consulta su correo en el{" "}
+              <Link href="/directorio" className="font-semibold text-blue-800 underline">
+                Directorio de asesores
+              </Link>
+              .
+            </li>
+            <li>
+              El asesor distrital verificará que el expediente esté completo y lo remitirá al asesor
+              nacional para su revisión y autorización.
+            </li>
+            <li>El asesor nacional iniciará el trámite cuando reciba el expediente completo.</li>
+          </ol>
+          <p className="mt-4 text-sm leading-relaxed text-slate-700">
+            El campamento al que solicites participar puede pedir requisitos adicionales.
+          </p>
+        </section>
 
         <p className="mt-8 rounded-2xl border border-amber-300 bg-amber-50 p-5 font-medium text-amber-900">
           Recuerda no comprar ningún vuelo hasta tener tu carta de aceptación final.
