@@ -138,7 +138,7 @@ export default function PoliticasPage() {
                   <tr>
                     <th className="px-4 py-3 font-semibold">Distrito</th>
                     <th className="px-4 py-3 font-semibold">Gobernador</th>
-                    <th className="px-4 py-3 font-semibold">Enterado: Asesor ICJ</th>
+                    <th className="px-4 py-3 font-semibold">Enterado: Asesor CIJ</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">

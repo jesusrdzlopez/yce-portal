@@ -328,19 +328,63 @@ export const BLOQUES: Bloque[] = [
       ], "Factores de selección"),
       it(
         "5.",
-        "Cada individuo que desee asistir a un campamento juvenil remitirá una solicitud con una fotografía suya al asesor de CIJ de distrito que le corresponda.",
+        "Cada individuo que desee asistir a un campamento juvenil remitirá la solicitud al asesor de CIJ del distrito que le corresponda. El expediente de cada candidato deberá reunir los siguientes documentos:",
         [
           it(
             "a.",
-            "La solicitud estará firmada por los Leones patrocinadores y, en la misma, el solicitante debe dejar constancia de que entiende y acepta los requisitos y el propósito del campamento."
+            "Formato de solicitud de participación llena (formato YCE1401 09/18 SP) en formato PDF.",
+            [
+              it(
+                "i.",
+                "Deberá estar firmada por el presidente del club de leones patrocinador y el padre o tutor del candidato. Con sus firmas, el solicitante y sus padres o tutores deben dejar constancia de que entienden y aceptan los requisitos y el propósito del campamento."
+              ),
+              it("ii.", "La solicitud debe tener la aprobación del asesor de CIJ de distrito"),
+              it(
+                "iii.",
+                "Carta de presentación personal a la posible familia anfitriona. Debe incluir información sobre sus intereses, estudios y pasatiempos; miembros de la familia y su ocupación; comunidad de origen; viajes previos; expectativas del intercambio; requisitos dietéticos, de salud o religiosos. La carta deberá estar escrita en el idioma oficial del intercambio, previamente acordado. Formato PDF."
+              ),
+              it(
+                "iv.",
+                "Se sugiere agregar fotografías del participante y de su familia, pero no es obligatorio."
+              ),
+            ]
           ),
           it(
             "b.",
-            "La solicitud debe tener la aprobación del asesor de CIJ de distrito, quien verificará que la documentación requerida se encuentre completa y la remitirá al asesor nacional para su revisión y autorización."
+            "Fotografía a color del participante en tamaño pasaporte, 4:3 o 4x6” y en formato PDF."
           ),
           it(
             "c.",
-            "Cada solicitante juvenil deberá incluir con su solicitud una carta de presentación personal a la posible familia anfitriona, y dicha carta debe incluir información sobre sus intereses, estudios y pasatiempos; miembros de la familia y su ocupación; comunidad de origen; viajes previos; expectativas del intercambio; requisitos dietéticos, de salud o religiosos. La carta deberá estar escrita en el idioma oficial del intercambio, previamente acordado."
+            "Fotografía o copia digital del pasaporte del candidato con vigencia de 6 meses o más al momento de la fecha probable de viaje. Formato PDF."
+          ),
+          it(
+            "d.",
+            "Formato de aplicación “APPLICATION & INDEMNITY FORM” debidamente llenado como hoja de cálculo. Formato XLSX.",
+            [
+              it(
+                "i.",
+                "Adjuntar la última hoja con las firmas autógrafas correspondientes. Impresa y digitalizada o con firmas digitales. Formato PDF."
+              ),
+            ]
+          ),
+          it(
+            "e.",
+            "Consentimiento para el tratamiento de datos personales y aceptación de condiciones de participación en el programa firmado. Puede enviarse solo la última hoja con las firmas autógrafas correspondientes impresa y digitalizada o con firmas digitales. Formato PDF."
+          ),
+          it(
+            "f.",
+            "Comprobante del pago de la cuota administrativa del distrito múltiple en formato PDF."
+          ),
+          it(
+            "g.",
+            "Se enviará una carpeta con todos los documentos digitales al email del asesor distrital que le corresponda al club de leones patrocinador.",
+            [
+              it(
+                "i.",
+                "El asesor distrital será el encargado de verificar que la documentación requerida se encuentre completa y la remitirá al asesor nacional para su revisión y autorización."
+              ),
+              it("ii.", "El asesor nacional iniciará el trámite al recibir el expediente debidamente integrado."),
+            ]
           ),
         ]
       ),
@@ -420,7 +464,7 @@ export const BLOQUES: Bloque[] = [
         ),
         it(
           "c.",
-          "Los gastos relacionados con el viaje incluyen el precio de los pasajes de ida y vuelta (transporte nacional e internacional), documentación, seguros, trámites migratorios, tasas de servicios de aeropuerto, aranceles de aduana y gastos derivados de escalas o estadías que surjan durante el viaje.",
+          "El participante y su familia cubrirán los gastos relacionados con el viaje, que incluyen el precio de los pasajes de ida y vuelta (transporte nacional e internacional), documentación, seguros, trámites migratorios, tasas de servicios de aeropuerto, aranceles de aduana y gastos derivados de escalas o estadías que surjan durante el viaje.",
           [
             it(
               "i.",
@@ -487,13 +531,13 @@ export const BLOQUES: Bloque[] = [
         ),
         it(
           "g.",
-          "Los padres o tutores de los jóvenes deben aceptar de que tienen la responsabilidad de pagar cualquier gasto imprevisto o de emergencia que tengan que pagar los Leones anfitriones."
+          "Los padres o tutores de los jóvenes deben aceptar que tienen la responsabilidad de pagar como reembolso cualquier gasto imprevisto o de emergencia que tengan que pagar los Leones anfitriones."
         ),
         it(
           "h.",
           "Los jóvenes participantes en un campamento internacional deben llevar consigo suficiente dinero para imprevistos, gastos médicos menores, compra de recuerdos o realización de actividades sociales no planificadas por los anfitriones."
         ),
-      ], "Leones patrocinadores"),
+      ], "Leones patrocinadores y familia del joven"),
       it("3.", "", [
         it(
           "a.",
