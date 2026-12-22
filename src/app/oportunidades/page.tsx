@@ -127,56 +127,64 @@ export default async function OportunidadesPage() {
           </Seccion>
 
           <Seccion titulo="¿Cómo hacer la solicitud?">
-            <ul className="space-y-2.5">
-              {[
-                <>
-                  Consulta nuestro{" "}
-                  <a href="#lista-de-campamentos" className="font-semibold text-blue-800 underline">
-                    directorio de campamentos
-                  </a>{" "}
-                  o el{" "}
-                  <a
-                    href={ENLACE_DIRECTORIO_INTERNACIONAL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-blue-800 underline"
-                  >
-                    directorio internacional
-                  </a>{" "}
-                  para ver dónde se ofrecen actualmente programas de campamentos e intercambios
-                  juveniles.
-                </>,
-                "Toma en cuenta los requisitos y las fechas límite para enviar la solicitud.",
-                "Prepara una pequeña lista de países a los que te interesaría ir.",
-                <>
-                  Comunícate con el{" "}
-                  <a
-                    href={ENLACE_BUSCADOR_CLUBES}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-blue-800 underline"
-                  >
-                    club de Leones local
-                  </a>{" "}
-                  para solicitar que sea tu club patrocinador.
-                </>,
-                <>
-                  Comunícate con el{" "}
-                  <Link href="/directorio" className="font-semibold text-blue-800 underline">
-                    asesor del programa del distrito
-                  </Link>{" "}
-                  al que pertenece el club patrocinador para verificar la elegibilidad y empiecen a
-                  preparar tu expediente.
-                </>,
-                "Las solicitudes se iniciarán exclusivamente con el asesor distrital para que posteriormente sean autorizadas por el asesor nacional.",
-                "Ningún trámite se iniciará sin haber cubierto la cuota de participación nacional.",
-              ].map((paso, i) => (
-                <li key={i} className="flex gap-3 leading-relaxed text-slate-700">
-                  <span className="mt-2.5 h-2 w-2 shrink-0 rounded-full bg-amber-400" />
-                  <span>{paso}</span>
-                </li>
-              ))}
-            </ul>
+            <ol className="list-decimal space-y-3 pl-6 leading-relaxed text-slate-700 marker:font-semibold marker:text-blue-900">
+              <li>
+                Consulta el{" "}
+                <a href="#lista-de-campamentos" className="font-semibold text-blue-800 underline">
+                  directorio de campamentos
+                </a>{" "}
+                o el{" "}
+                <a
+                  href={ENLACE_DIRECTORIO_INTERNACIONAL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-blue-800 underline"
+                >
+                  directorio internacional
+                </a>
+                . Selecciona los destinos que te interesan y revisa sus requisitos y fechas límite.
+              </li>
+              <li>
+                Solicita el patrocinio de un{" "}
+                <a
+                  href={ENLACE_BUSCADOR_CLUBES}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-blue-800 underline"
+                >
+                  Club de Leones local
+                </a>
+                .
+              </li>
+              <li>
+                Contacta al{" "}
+                <Link href="/directorio" className="font-semibold text-blue-800 underline">
+                  asesor distrital de CIJ
+                </Link>{" "}
+                que corresponda a tu club patrocinador para confirmar que cumples los requisitos.
+              </li>
+              <li>
+                Reúne los archivos indicados en{" "}
+                <Link href="/documentos" className="font-semibold text-blue-800 underline">
+                  Documentos
+                </Link>{" "}
+                en una sola carpeta digital. Cubre la totalidad de la cuota administrativa del
+                Distrito Múltiple B México e incluye el comprobante de pago en PDF.
+              </li>
+              <li>
+                Envía la carpeta completa por correo electrónico al asesor distrital de CIJ de tu
+                club patrocinador. Consulta su dirección de correo en el{" "}
+                <Link href="/directorio" className="font-semibold text-blue-800 underline">
+                  Directorio de asesores
+                </Link>
+                .
+              </li>
+              <li>
+                El asesor distrital verificará que el expediente esté completo y lo remitirá al
+                asesor nacional para su revisión y autorización. El asesor nacional iniciará el
+                trámite cuando reciba el expediente completo.
+              </li>
+            </ol>
           </Seccion>
         </div>
 
